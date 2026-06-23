@@ -102,3 +102,10 @@ def update_product(product_id: int, data:ProductUpdateSchema,  session: Session)
         'status': status.HTTP_200_OK,
         'data': product
     }
+    
+    
+    
+    
+    
+    
+    

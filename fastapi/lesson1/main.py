@@ -1,7 +1,7 @@
 from fastapi import FastAPI, status
 from fastapi.requests import Request
 from products.router import router as product_router
-from accounts.router import router as router_user
+from user.router import  router as router_user
 
 
 
